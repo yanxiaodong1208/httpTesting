@@ -1,0 +1,12 @@
+{
+  "regionCode": "CN",
+  "method": "/api/rest/tc/getTemplateGroupListV2",
+  "productId": "2",
+  "sign": "c07faa31bb35c10cc66915721b4d0c0d",
+  "language": "zh_CN",
+  "appKey": "100686TS",
+  "user": "0",
+  "device": "DAoXql58",
+  "content": "{\"countryCode\":\"CN\",\"lang\":\"zh_CN\",\"model\":\"viva_template_theme\",\"modelCodeList\":\"viva_template_theme\",\"deliveryType\":2}",
+  "timestamp": "1750737250560"
+}

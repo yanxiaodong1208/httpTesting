@@ -1,0 +1,13 @@
+pro:
+  scheme: https://
+  host: api-chn.rthdo.com
+  port:
+pre:
+  host:
+  port:
+qa:
+  host:
+  port:
+
+
+

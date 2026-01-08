@@ -1,0 +1,30 @@
+test_info:
+  scheme: ${scheme}
+  host: ${host}
+  port: ${port}
+  method: get
+  address: /api/rest/tc/getTemplateGroupListV2
+  headers: ${headers}
+  content_type: ${content_type}
+test_cases:
+  -parameter: tc_getTemplateGroupListV2_request.json
+  -check_response:
+    check_type: check_json
+    expected_code: 200
+    expected_result: tc_getTemplateGroupListV2_response.json
+  -check_db:
+      - check_type: mysql
+        execute_sql: select * from authors where author_id='${adultCode}'
+          # 期望结果，要求必须为列表类型，以支持多条结果校验，且排序与sql查询结果一致，期望结果条数必须小于等于实际结果，期望结果字段数也必须小于等于实际结果。
+        expected_result:
+            - author_id: '${adultCode}'
+              author_name: 阿加莎
+              address: 英国
+              sex: 女
+#      - check_type: oracle
+
+
+
+
+
+
